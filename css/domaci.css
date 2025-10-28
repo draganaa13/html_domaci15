@@ -1,0 +1,30 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+.orderForm {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	margin-top: 30px;
+}
+.orderForm div {
+	margin-top: 10px;
+}
+
+.placanje {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.buyButton {
+	background-color: rgb(0, 162, 255);
+	padding: 5px 10px;
+}
+
+@media only screen and (max-width: 640px) {
+	.orderForm {
+		width: 100%;
+	}
+}

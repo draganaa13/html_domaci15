@@ -1,0 +1,55 @@
+* {
+	margin: 0%;
+	padding: 0%;
+}
+.singleProduct {
+	width: 20%;
+}
+
+.singleProduct img {
+	width: 100%;
+}
+
+.productHolder {
+	margin: 10px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.buyButton {
+	display: block;
+	text-decoration: none;
+	background-color: black;
+	color: bisque;
+	text-align: center;
+	padding: 10px;
+	width: 150px;
+	border: 1px solid black;
+	transition: 1s ease;
+}
+.buyButton:hover {
+	background-color: bisque;
+	color: black;
+}
+
+@media only screen and (min-width: 641px) and (max-width: 1023px) {
+	.singleProduct {
+		width: 30%;
+	}
+	.buyButton {
+		width: 100%;
+		padding: 10px 0px;
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.singleProduct {
+		width: 85%;
+	}
+	.buyButton {
+		width: 100%;
+		padding: 10px 0px;
+	}
+}

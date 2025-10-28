@@ -1,0 +1,16 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.orderForm {
+	display: flex;
+	flex-direction: column;
+}
+
+.orderForm div {
+	width: 200px;
+}
+.orderForm div {
+	margin-top: 10px;
+}
